@@ -1,22 +1,3 @@
-"""
-import csv
-
-
-def load_data():
-    with open("data/source.scv", "r", encoding="utf-8-sig", newline="") as file:
-        reader = csv.DictReader(file)
-        data = list(reader)
-
-    return data
-
-
-if __name__ == "__main__":
-    data = load_data()
-
-    print("Количество записей:", len(data))
-    print("Первая запись:", data[0])
-"""
-
 import csv
 from pathlib import Path
 
